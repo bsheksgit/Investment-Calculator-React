@@ -1,10 +1,10 @@
+import Header from "./components/Header.jsx"
+
 function App() {
   return (
     <>
-    <header id="header">
-      <img src="investment-calculator-logo.png"/>
-      <h1>React Investment Calculator</h1>
-    </header>
+    <Header />
+
     <section id="user-input">
       <div className="input-group">
       <p>
