@@ -1,19 +1,5 @@
-import {useState} from 'react';
-export default function UserInput(){
-    const [userInput, setuserInput] = useState({
-        initialInvestment: 10000,
-        annualInvestment: 1000,
-        expectedReturn: 12,
-        duration: 10
-    });
-    function handleChange(inputIdentifier, newValue){
-        setuserInput( prevValue => { 
-            return {
-                ...prevValue,
-                [inputIdentifier]: newValue
-            };
-        });
-    }
+export default function UserInput({userInput, handleChange}){
+
     return(
     <section id="user-input">
       <div className="input-group">
